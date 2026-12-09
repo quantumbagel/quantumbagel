@@ -11,7 +11,7 @@ Currently working on
 
 ...and some more stealthy things I can't share here ;)
 
-I also contribute to open source (occasionally) and enjoy running!
+I also contribute to open source (occasionally) and enjoy running, hiking, and playing video games!
 
 Linkies (don't hesitate to reach out!):
 [Resume](https://quantumbagel.net/resume) · [Portfolio](https://quantumbagel.net) · [Discord](https://discordapp.com/users/897146430664355850)
