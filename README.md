@@ -7,7 +7,7 @@ Currently working on
 - [aerpawlib](https://github.com/aerpaw/aerpawlib) - vehicle control library for AERPAW
 - [PyAerial](https://github.com/quantumbagel/PyAerial) - ADS-B receiver network
 - [Strife](https://github.com/quantumbagel/Strife) – multiplayer board games for Discord
-- emulators in Scratch ([play SNES](https://quantumbagel.net/snes/), [play N64](https://quantumbagel.net/n64/)), ([play ColecoVision](https://turbowarp.org/1440984964?fps=60))
+- emulators in Scratch ([play SNES](https://quantumbagel.net/snes/), [play N64](https://quantumbagel.net/n64/), [play ColecoVision](https://turbowarp.org/1440984964?fps=60))
 
 ...and some more stealthy things I can't share here ;)
 
